@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\user\\\\Prog\\\\euro_drag_n_drop\\\\scripts\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\user\\\\Prog\\\\euro_drag_n_drop\\\\server\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\user\\\\Prog\\\\euro_drag_n_drop\\\\data\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\user\\\\Prog\\\\euro_drag_n_drop\\\\deploy\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\user\\\\Prog\\\\euro_drag_n_drop\\\\src\\\\components\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\user\\\\Prog\\\\euro_drag_n_drop\\\\src\\\\utils\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\user\\\\Prog\\\\euro_drag_n_drop\\\\src\\\\types\")",
+      "PowerShell(cd \"C:\\\\Users\\\\user\\\\Prog\\\\euro_drag_n_drop\"; $env:MEDIA_DIR = \"C:\\\\Users\\\\user\\\\Eurovision_All_Years\"; node scripts/scan-media.js 2>&1)"
+    ]
+  }
+}
