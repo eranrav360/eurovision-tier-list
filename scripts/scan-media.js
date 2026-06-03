@@ -12,8 +12,7 @@ if (!MEDIA_DIR) {
   process.exit(1)
 }
 
-const SUPPORTED_EXT = new Set(['.mp3', '.jpg', '.jpeg', '.png', '.webp'])
-const IMAGE_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp'])
+const SUPPORTED_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp'])
 const YEAR_RE = /^\d{4}$/
 
 function slugify(str) {
@@ -55,10 +54,7 @@ for (const year of yearDirs) {
     const id = slugify(`${parsedYear}-${country}-${artist}`)
 
     const existing = byBase.get(id)
-    // Prefer image over mp3; skip if we already have an image and this is mp3
-    if (existing && IMAGE_EXT.has(path.extname(existing.filename).toLowerCase()) && !IMAGE_EXT.has(ext)) {
-      continue
-    }
+    if (existing) continue  // keep first match per song identity
 
     byBase.set(id, {
       id,
