@@ -53,15 +53,14 @@ for (const year of yearDirs) {
     }
 
     const id = slugify(`${parsedYear}-${country}-${artist}`)
-    const key = `${year}/${base}`
 
-    const existing = byBase.get(key)
+    const existing = byBase.get(id)
     // Prefer image over mp3; skip if we already have an image and this is mp3
     if (existing && IMAGE_EXT.has(path.extname(existing.filename).toLowerCase()) && !IMAGE_EXT.has(ext)) {
       continue
     }
 
-    byBase.set(key, {
+    byBase.set(id, {
       id,
       year: parsedYear,
       title,
